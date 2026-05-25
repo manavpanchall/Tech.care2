@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech.Care - Patient Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+
+            <div class="logo">
+                <img src="img/TestLogo.svg" alt="Tech.Care Logo">
+            </div>
+
+            <nav class="navigation">
+
+                <div class="nav-item">
+                    <img src="img/home_FILL0_wght300_GRAD0_opsz24.svg" alt="Home">
+                    <span>Home</span>
+                </div>
+
+                <div class="nav-item active">
+                    <img src="img/group_FILL0_wght300_GRAD0_opsz24.svg" alt="Patients">
+                    <span>Patients</span>
+                </div>
+
+                <div class="nav-item">
+                    <img src="img/calendar_today_FILL0_wght300_GRAD0_opsz24.svg" alt="Schedule">
+                    <span>Schedule</span>
+                </div>
+
+                <div class="nav-item">
+                    <img src="img/chat_bubble_FILL0_wght300_GRAD0_opsz24.svg" alt="Message">
+                    <span>Message</span>
+                </div>
+
+                <div class="nav-item">
+                    <img src="img/credit_card_FILL0_wght300_GRAD0_opsz24.svg" alt="Transactions">
+                    <span>Transactions</span>
+                </div>
+
+            </nav>
+
+            <div class="user-info">
+
+                <img src="img/senior-woman-doctor-and-portrait-smile-for-health-2023-11-27-05-18-16-utc.png" alt="User Profile">
+
+                <div class="user-details">
+                    <div class="user-name">Dr. Jessica Miller</div>
+                    <div class="user-role">General Practitioner</div>
+                </div>
+
+            </div>
+
+            <div class="header-actions">
+                <img src="img/settings_FILL0_wght300_GRAD0_opsz24.svg" alt="Settings">
+                <img src="img/more_vert_FILL0_wght300_GRAD0_opsz24.svg" alt="More">
+            </div>
+
+        </header>
+
+        <main class="main-content">
+
+            <aside class="sidebar">
+
+                <div class="sidebar-header">
+                    <h2>Patients</h2>
+
+                    <img src="img/search_FILL0_wght300_GRAD0_opsz24.svg" alt="Search">
+                </div>
+
+                <div class="patient-list-container">
+
+                    <div class="patient-list">
+                    </div>
+
+                </div>
+
+            </aside>
+
+            <div class="dashboard">
+
+                <section class="chart-section">
+
+                    <div class="chart-header">
+
+                        <h2>Blood Pressure</h2>
+
+                        <div class="chart-filter">
+                            <span>Last 6 months</span>
+
+                            <img src="img/expand_more_FILL0_wght300_GRAD0_opsz24.svg" alt="Expand">
+                        </div>
+
+                    </div>
+
+                    <div class="chart-container">
+
+                        <div class="chart-wrapper">
+
+                            <div class="chart-left">
+                                <canvas id="bloodPressureChart"></canvas>
+                            </div>
+
+                            <div class="chart-right">
+
+                                <div class="chart-legend">
+
+                                    <div class="legend-item">
+                                        <div class="legend-color systolic"></div>
+
+                                        <div class="legend-label">
+                                            Systolic
+                                        </div>
+                                    </div>
+
+                                    <div class="legend-value">
+                                        0
+                                    </div>
+
+                                    <div class="legend-status">
+                                        <img src="img/ArrowUp.png" alt="Trend">
+
+                                        <span>-</span>
+                                    </div>
+
+                                </div>
+
+                                <div class="chart-divider"></div>
+
+                                <div class="chart-legend">
+
+                                    <div class="legend-item">
+                                        <div class="legend-color diastolic"></div>
+
+                                        <div class="legend-label">
+                                            Diastolic
+                                        </div>
+                                    </div>
+
+                                    <div class="legend-value">
+                                        0
+                                    </div>
+
+                                    <div class="legend-status">
+                                        <img src="img/ArrowDown.png" alt="Trend">
+
+                                        <span>-</span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section class="vitals-section">
+
+                    <div class="vital-card">
+                        <img src="img/respiratory rate.svg" alt="Respiratory Rate">
+
+                        <div class="vital-label">
+                            Respiratory Rate
+                        </div>
+
+                        <div class="vital-value">
+                            -
+                        </div>
+
+                        <div class="vital-status">
+                            -
+                        </div>
+                    </div>
+
+                    <div class="vital-card">
+
+                        <img src="img/temperature.svg" alt="Temperature">
+
+                        <div class="vital-label">
+                            Temperature
+                        </div>
+
+                        <div class="vital-value">
+                            -
+                        </div>
+
+                        <div class="vital-status">
+                            -
+                        </div>
+
+                    </div>
+
+                    <div class="vital-card">
+
+                        <img src="img/HeartBPM.svg" alt="Heart Rate">
+
+                        <div class="vital-label">
+                            Heart Rate
+                        </div>
+
+                        <div class="vital-value">
+                            -
+                        </div>
+
+                        <div class="vital-status">
+                            -
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <section class="profile-section">
+
+                    <div class="profile-image">
+                        <img src="" alt="Jessica Taylor">
+                    </div>
+
+                    <h2>Jessica Taylor</h2>
+
+                    <div class="profile-info">
+
+                        <div class="info-item">
+
+                            <img src="img/BirthIcon.svg" alt="Birth Date">
+
+                            <div class="info-details">
+                                <div class="info-label">
+                                    Birth Date
+                                </div>
+
+                                <div class="info-value" id="birth-date">
+                                    -
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="info-item">
+
+                            <img src="img/FemaleIcon.svg" alt="Gender">
+
+                            <div class="info-details">
+                                <div class="info-label">
+                                    Gender
+                                </div>
+
+                                <div class="info-value" id="gender">
+                                    -
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="info-item">
+
+                            <img src="img/PhoneIcon.svg" alt="Phone">
+
+                            <div class="info-details">
+                                <div class="info-label">
+                                    Contact Info
+                                </div>
+
+                                <div class="info-value" id="contact-info">
+                                    -
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="info-item">
+
+                            <img src="img/PhoneIcon.svg" alt="Emergency">
+
+                            <div class="info-details">
+                                <div class="info-label">
+                                    Emergency Contacts
+                                </div>
+
+                                <div class="info-value" id="emergency-contact">
+                                    -
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="info-item">
+
+                            <img src="img/InsuranceIcon.svg" alt="Insurance">
+
+                            <div class="info-details">
+                                <div class="info-label">
+                                    Insurance Provider
+                                </div>
+
+                                <div class="info-value" id="insurance">
+                                    -
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <button class="profile-action">
+                        Show All Information
+                    </button>
+
+                </section>
+
+                <!-- Diagnosis Section -->
+
+                <section class="diagnosis-section">
+
+                    <h2>Diagnosis History</h2>
+
+                    <div class="diagnosis-container">
+
+                        <div class="diagnosis-header">
+
+                            <div class="diagnosis-column">
+                                Problem/Diagnosis
+                            </div>
+
+                            <div class="diagnosis-column">
+                                Description
+                            </div>
+
+                            <div class="diagnosis-column">
+                                Status
+                            </div>
+
+                        </div>
+
+                        <div class="diagnosis-list">
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- Lab Results Section -->
+
+                <section class="appointments-section">
+
+                    <h2>Lab Results</h2>
+
+                    <div class="lab-results-list">
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
